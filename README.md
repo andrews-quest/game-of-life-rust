@@ -1,8 +1,8 @@
 # Conway's Game of Life in Rust
 
+<img width="787" height="648" alt="rust_game_of_life" src="https://github.com/user-attachments/assets/1f99116e-29d9-4bf8-a48c-8354e8c6f55c" />
 
-[![Conway's Game of 
-Life](https://www.youtube.com/watch?v=uv5P7fi_XOw/0.jpg)](https://www.youtube.com/watch?v=uv5P7fi_XOw)
+[Video Demonstration](https://www.youtube.com/watch?v=uv5P7fi_XOw)
 
 ## Description
 
